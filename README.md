@@ -136,12 +136,3 @@ IF(
     )
 )
 ```
-
-## 📈 Key Findings and Insights
-
-The dashboard provides the following insights:
-
-| Analysis | Result |
-|---|---|
-| Total Patients | 768 |
-| Diabetic Patients
